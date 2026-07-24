@@ -1,6 +1,6 @@
 cask "moodito" do
-  version "1.12.0"
-  sha256 "3d74b4a4953dc7e7f4cd479e083b5f56c15f634d5356d9bcc89acacd9c5d74cd"
+  version "1.12.1"
+  sha256 "2c6f69ef072982d1095fcf418c0a2f74957d7ad21644aad9d290a9f5de59a843"
 
   url "https://github.com/georgiosnikitas/moodito/releases/download/v#{version}/Moodito-v#{version}.zip"
   name "Moodito"
